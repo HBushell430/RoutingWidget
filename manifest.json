@@ -1,0 +1,22 @@
+{
+  "name": "fire-station-router",
+  "label": "Fire Station Router",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.17.0",
+  "author": "Your Organization",
+  "description": "Route optimizer for fire stations with point selection",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "hasUIConfig": true,
+    "supportInlineEditing": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 350,
+    "height": 600
+  }
+}
